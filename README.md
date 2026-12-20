@@ -1,1 +1,1 @@
-# 730-days-with-my-pari
+# 730-days-with-pari
